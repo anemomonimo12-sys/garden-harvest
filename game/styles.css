@@ -1,0 +1,32 @@
+/* Page chrome around the Sunnypatch Garden canvas: centred, warm, quiet. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #2e4a26;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #fff8e7;
+}
+#wrap {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 18px 12px 24px;
+  text-align: center;
+}
+#game {
+  width: min(100%, 980px);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  background: #cfe8a8;
+}
+#about {
+  max-width: 980px;
+  margin: 14px auto 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d8e8c8;
+  text-align: left;
+}
